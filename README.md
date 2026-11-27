@@ -91,5 +91,5 @@ n8n · Claude API (Anthropic) · Adzuna API · Google Sheets · Gmail
 
 ## Authors
 
-- **Güney Doğrul**
-- **Ali Emre Keser** ([LinkedIn](https://www.linkedin.com/in/ali-emre-keser/))
+- **Güney Doğrul** ([GitHub](https://github.com/JeeDee03))
+- **Ali Emre Keser** ([GitHub](https://github.com/AliEmreKeser) · [LinkedIn](https://www.linkedin.com/in/ali-emre-keser/))
